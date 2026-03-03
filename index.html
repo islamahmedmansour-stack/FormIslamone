@@ -1,0 +1,140 @@
+<html>
+
+<head>
+    <title> Registration form </title>
+    <link rel="stylesheet" href="">
+    <link rel="icon" href="form-icon.jpg">
+    <meta charset="UTF-8">
+    <meta name="description" content="feel the Registration form ">
+    <meta name="keywords" content="Registration ,form , connect ">
+    <meta name="author" content="Islam Mansour">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="background-image:linear-gradient(to left top , #7bcec8 ,#0696ea ) ;">
+    <h1 style="text-align: center; color: white; font-size: 40px;"> student Registation Portal </h1>
+    <h3 style="text-align: center; color: white;">join our learning community and upskill yourself</h3>
+    <hr style="color: white; width: 80%;">
+    <!-- All Form section -->
+    <form>
+        <div
+            style="width: 80% ; margin: auto; height: 670px; background-color:#25434e; padding: 10px; padding-top:30px ; border-radius:20px ;">
+            <!-- form First section Personal Info -->
+            <div style="border: 5px solid #0696ea ; padding-left: 20px; height:320px; border-radius:15px ;">
+                <div
+                    style="background-image:linear-gradient(to left top , #7bcec8 ,#0696ea ) ; color: white; font-size: 20px; transform:translate(0,-12px);width:180px ; text-align: center; border-radius: 5px;">
+                    Personal Information</div>
+                <!-- table info one -->
+                <table style="height: 300px ;">
+                    <tr>
+                        <td>
+                            <label style="color: white; ">Frist Name:</label>
+                        </td>
+                        <td>
+                            <input type="text" name="fullName" placeholder="Enter your full name" style="width:200px ;"
+                                required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label style="color: white; ">Email Address:</label>
+                        </td>
+                        <td>
+                            <input type="email" name="email" placeholder="example@email.com" style="width:200px ;"
+                                required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label style="color: white; ">Password:</label>
+                        </td>
+                        <td>
+                            <input type="password" name="password" placeholder="Choose a strong password"
+                                style="width:200px ;" required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label style="color: white; ">Phone Number:</label>
+                        </td>
+                        <td>
+                            <input type="number" name="PhoneNum" placeholder="+201xxxxxxxx" style="width:200px ;"
+                                required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label style="color: white; ">Date of Birth:</label>
+                        </td>
+                        <td>
+                            <input type="date" name="birthDay" style="width:200px ;" required>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label style="color: white; ">Favorite color:</label>
+                        </td>
+                        <td>
+                            <input type="color" name="Fcolor">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <label style="color: white; ">Upload Profile Photo:</label>
+                        </td>
+                        <td>
+                            <input type="file" name="ProfilePhoto" style="color: white;" required>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <br>
+            <!--form second section Academic Info  -->
+            <div style="border: 5px solid #0696ea ; padding-left: 20px; height:250px; border-radius:15px ;">
+                <div
+                    style="background-image:linear-gradient(to left top , #7bcec8 ,#0696ea ) ; color: white; font-size: 20px; transform:translate(0,-12px);width:200px ; text-align: center;border-radius: 5px;">
+                    Academic Information </div>
+                <label style="color:white ;">Choose Course: </label>
+                <select name="course" style="width: 200px; margin-left: 40px;">
+                    <option value="frontend">
+                        Front End
+                    </option>
+                    <option value="backend">
+                        Back End
+                    </option>
+                    <option value="dataAnalysis">
+                        Data Analysis
+                    </option>
+                    <option value="mobileApp">
+                        Mobile App
+                    </option>
+                </select>
+                <br>
+                <br>
+                <label style="color: white;">Skills:</label>
+                <br>
+                <input type="checkbox" name="skills" value="HTML"><label style="color:white ;">HTML</label>
+                <input type="checkbox" name="skills" value="CSS"><label style="color:white ;">CSS</label>
+                <input type="checkbox" name="skills" value="JAVASCRIPT"><label style="color:white ;">JAVASCRIPT</label>
+                <input type="checkbox" name="skills" value="REACT"><label style="color:white ;">REACT</label>
+                <br>
+                <br>
+                <label style="color: white;">About You:</label>
+                <br>
+                <textarea name="aboutYou" placeholder="Tell us about your goals" cols="40" rows="4"
+                    style="width:350px ;height:100px ;"></textarea>
+
+            </div>
+            <br>
+            <div style="width:30% ; margin: auto;">
+                <input type="submit" value="Register Now" style=" display: inline-block;  width: 200px; height:30px ;background-image:linear-gradient(to left , #7bcec8 ,#0696ea ) ; border: none; font-size:20px ;border-radius:10px ;" >
+                  <input type="reset" value="Reset" style=" display: inline-block;  width: 100px; height:30px ;background-image:linear-gradient(to right , white ,#593eac 40% ) ; border: none; font-size:20px ;border-radius:10px ;" >
+               
+            </div>
+        </div>
+
+
+    </form>
+</body>
+
+</html>
